@@ -1,7 +1,7 @@
 interfaces {
     ethernet eth0 {
         address "172.20.20.13/24"
-        address "3fff:172:20:20::9/64"
+        address "3fff:172:20:20::b/64"
         description "Management Interface"
     }
     ethernet eth1 {
@@ -27,16 +27,8 @@ pki {
 protocols {
     rip {
         interface eth1 {
-            split-horizon {
-                disable
-            }
         }
         interface eth2 {
-            split-horizon {
-                disable
-            }
-        }
-        interface eth3 {
         }
         network "10.2.3.0/30"
         network "10.3.7.0/30"
